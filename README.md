@@ -1,3 +1,18 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Pruthvi-Lab&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Motion-led%20project%20documentation&descAlignY=62&color=0:0F172A,45:312E81,100:06B6D4" width="100%" alt="Pruthvi-Lab animated hero banner" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=900&height=52&lines=Build.%20Animate.%20Ship.%20Pruthvi-Lab" alt="Animated project introduction" />
+
+<a href="https://github.com/PruthvirajsinhMakwana/Pruthvi-Lab"><img src="https://img.shields.io/badge/SOURCE-GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="Source repository" /></a>
+<a href="https://pruthvirajsinh.in"><img src="https://img.shields.io/badge/PORTFOLIO-pruthvirajsinh.in-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+
+</div>
+
+# Pruthvi-Lab
+
+> A laboratory for web, UI and interactive experiments
+
 # 🚀 Pruthvi's Lab - AI-Powered Learning Platform
  
 <div align="center">
@@ -10,7 +25,7 @@
 
 **An AI-powered educational platform with 400+ AI tools, tutorials, code library, and creative studio**
 
-[🌐 Live Demo](https://dev-api-learn.lovable.app) • [📖 Documentation](#features) • [🤝 Community](https://t.me/BAPU_EMPIRE)
+[🌐 Live Demo](https://dev-api-learn.original project.app) • [📖 Documentation](#features) • [🤝 Community](https://t.me/BAPU_EMPIRE)
 
 </div>
 
@@ -49,7 +64,7 @@
 
 | Environment | URL |
 |-------------|-----|
-| 🌐 **Production** | [https://dev-api-learn.lovable.app](https://dev-api-learn.lovable.app) |
+| 🌐 **Production** | [https://dev-api-learn.original project.app](https://dev-api-learn.original project.app) |
 | 💬 **Telegram Community** | [https://t.me/BAPU_EMPIRE](https://t.me/BAPU_EMPIRE) |
 | 🌍 **Portfolio** | [https://pruthvirajsinh.in](https://pruthvirajsinh.in) |
 
@@ -240,7 +255,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/pruthvis-lab.git
+git clone https://github.com/PruthvirajsinhMakwana/pruthvis-lab.git
 
 # Navigate to project directory
 cd pruthvis-lab
